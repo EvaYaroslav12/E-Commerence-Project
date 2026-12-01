@@ -171,6 +171,13 @@ body {
     transform: translateY(1px) scale(0.99);
 }
 
+.buttons {
+    background-color: #6e2222;
+    height: 40px;
+}
+.filters{
+    font-size: 24;
+}
 
 .add-btn {
     width: 50px;
